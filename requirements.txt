@@ -1,0 +1,10 @@
+# Generated from repository imports; versions were not pinned.
+matplotlib
+numpy
+opencv-python
+pandas
+scikit-learn
+seaborn
+torch
+torchvision
+ultralytics
